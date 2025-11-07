@@ -1,4 +1,4 @@
-# IoT Telemetry System - Complete Beginner's Guide
+# IoT Telemetry System 
 
 ## 📋 Project Overview
 This project creates a professional IoT telemetry system where:
